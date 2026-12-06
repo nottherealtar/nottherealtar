@@ -172,7 +172,7 @@ drwxr-xr-x  2 user  staff
       "tech": [
         "HTML"
       ],
-      "progress": "██████░░░░ 69%"
+      "progress": "████████░░ 86%"
     },
     {
       "name": "brrrcommits",
@@ -180,7 +180,7 @@ drwxr-xr-x  2 user  staff
       "tech": [
         "Markdown"
       ],
-      "progress": "█████████░ 92%"
+      "progress": "████████░░ 82%"
     }
   ]
 }
@@ -232,9 +232,6 @@ drwxr-xr-x  2 user  staff
 <!--START_SECTION:activity-->
 1. 🔨 Pushed 1 commit(s) to nottherealtar/react-portfolio
 1. ⭐ Starred Louis-CFM/coucou
-1. 🔨 Pushed 1 commit(s) to nottherealtar/react-portfolio
-1. 🎉 merged PR in nottherealtar/react-portfolio
-1. 🎉 opened PR in nottherealtar/react-portfolio
 <!--END_SECTION:activity-->
 
 ---
